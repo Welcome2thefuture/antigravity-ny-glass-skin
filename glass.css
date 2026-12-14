@@ -111,24 +111,26 @@ html[data-nyglass=Codex] .shell-debug-panel-margins main > [class*="electron:bg-
 html[data-nyglass=Codex] [class*="electron:bg-surface"] :is(button[role="combobox"],button[aria-haspopup],select,input,textarea,[role="radiogroup"],[role="tablist"],kbd){
  background-color:rgba(48,40,74,.72)!important;color:#fafaff!important;border-color:rgba(255,239,249,.26)!important
 }
+html[data-nyglass=Codex] .shell-debug-panel-margins [data-ny-codex-glass],
 html[data-nyglass=Codex] main:has([class*="electron:bg-surface"]) [data-ny-codex-glass],
 html[data-nyglass=Codex] [class*="electron:bg-surface"] [data-ny-codex-glass],
 html[data-nyglass=Codex] [class*="electron:bg-surface"] :is(.bg-surface-card,.bg-surface-secondary,.bg-surface-elevated,.bg-token-main-surface-primary,.bg-token-main-surface-secondary,.bg-token-bg-primary,.bg-token-bg-secondary,.bg-white,.bg-card,.bg-secondary,.bg-muted){
- background-color:rgba(36,29,60,.62)!important;color:#fafaff!important;border-color:rgba(255,239,249,.2)!important;
- box-shadow:inset 0 1px 0 rgba(255,255,255,.14),inset 0 0 0 1px rgba(255,239,249,.16)!important
+ background-color:rgba(48,40,74,.72)!important;color:#fafaff!important;border-color:transparent!important;box-shadow:none!important
 }
+html[data-nyglass=Codex] .shell-debug-panel-margins button[data-ny-codex-glass]:hover,
 html[data-nyglass=Codex] main:has([class*="electron:bg-surface"]) button[data-ny-codex-glass]:hover{
- background-color:rgba(68,55,104,.74)!important
+ background-color:rgba(74,62,112,.84)!important
 }
+html[data-nyglass=Codex] .shell-debug-panel-margins [data-ny-codex-glass] :is(span,p,div,h1,h2,h3,h4,label,svg):not(button[role="switch"] *,pre *,code *),
 html[data-nyglass=Codex] main:has([class*="electron:bg-surface"]) [data-ny-codex-glass] :is(span,p,div,h1,h2,h3,h4,label,svg):not(button[role="switch"] *,pre *,code *){color:#fafaff!important}
 html[data-nyglass=Codex] [class*="electron:bg-surface"] a{color:#c9b8ff!important}
 html[data-nyglass=Codex] [class*="electron:bg-surface"] [role="progressbar"]{background-color:rgba(255,239,249,.16)!important}
 html[data-nyglass=Codex] [class*="electron:bg-surface"] [role="progressbar"] > div{background-color:#c49bff!important}
 html[data-nyglass=Codex] [class*="electron:bg-surface"] button[role="switch"]{
- background-color:rgba(88,76,126,.68)!important;box-shadow:inset 0 0 0 1px rgba(255,239,249,.28)!important
+ background-color:rgba(88,76,126,.68)!important;border-radius:9999px!important;box-shadow:none!important
 }
 html[data-nyglass=Codex] [class*="electron:bg-surface"] button[role="switch"]:is([aria-checked="true"],[data-state="checked"]){
- background-color:rgba(168,128,245,.85)!important;box-shadow:inset 0 0 0 1px rgba(255,225,248,.55)!important
+ background-color:rgba(168,128,245,.85)!important;border-radius:9999px!important;box-shadow:none!important
 }
 html[data-nyglass=Codex] [class*="electron:bg-surface"] :is([role="radiogroup"],[role="tablist"]) > :is(button,[role="radio"],[role="tab"])[aria-checked="false"],
 html[data-nyglass=Codex] [class*="electron:bg-surface"] :is([role="radiogroup"],[role="tablist"]) > :is(button,[role="radio"],[role="tab"])[aria-selected="false"]{
@@ -264,14 +266,17 @@ html[data-nyglass=Antigravity] .agy-sheet .agy-spotlight-card{background-color:#
 html[data-nyglass=Antigravity] .agy-sheet .bg-background:has(.agy-pill) :is(.text-tertiary-foreground,.text-muted-foreground,.text-secondary-foreground){color:#d8eaff!important}
 
 /* Codex native menus: label, counter and title have distinct foreground tokens. */
-html[data-nyglass=Codex] :is([role=menu],[role=listbox],.Menu-XroMTp,[class^="Menu-"]:has([class*="RowContent-"]),[data-cmdk-root],.command-menu-dialog,.global-command-menu-dialog){
- --color-text:#fff!important;--color-text-primary:#fff!important;--color-text-secondary:#fff!important;--color-text-tertiary:#fff!important;
+html[data-nyglass=Codex] :is([role=menu],[role=listbox],[data-radix-menu-content],[data-slot="dropdown-menu-content"],[data-slot="popover-content"],.Menu-XroMTp,[class^="Menu-"]:has([class*="RowContent-"]),[data-cmdk-root],.command-menu-dialog,.global-command-menu-dialog){
+ --color-text:#fff!important;--color-text-primary:#fff!important;--color-text-secondary:#e4dcff!important;--color-text-tertiary:#d8cef8!important;--color-text-quaternary:#cfc5f2!important;--muted-foreground:#dcd4f8!important;
  --color-text-emphasis:#fff;--color-surface:#201b35;--color-surface-elevated:#211c37;--color-codex-application-menu:#1b172e;--color-codex-application-menu-selection:#45405a;
  --input-placeholder-text-color:#eeeaff;--menu-danger-color:#ff9da8;
  color:#fff!important;background-color:rgba(21,17,41,.97)!important;border-color:#dfd7ff38!important
 }
-html[data-nyglass=Codex] :is([role=menu],[role=listbox],.Menu-XroMTp,[class*="MenuList-"],[data-cmdk-root]) :is([class*="Title-"],[class*="Description-"],[class*="ItemContent-"],[class*="RowContent-"],[class*="SelectItemValue-"],[role=menuitem],[role=option],.text-default,.text-secondary,.text-tertiary,.tabular-nums,[cmdk-item]):not(:where([data-color=danger],[data-color=danger] *,[aria-disabled=true],[aria-disabled=true] *,[data-disabled],[data-disabled] *,[class*="danger"],[class*="warning"],[class*="success"],[class*="error"],[role=alert] *,pre *,code *,.monaco-editor *,.xterm *)){
- color:#fff!important
+html[data-nyglass=Codex] :is([role=menu],[role=listbox],[data-radix-menu-content],[data-slot="dropdown-menu-content"],[data-slot="popover-content"],.Menu-XroMTp,[class*="MenuList-"],[data-cmdk-root]) :is([class*="Title-"],[class*="Description-"],[class*="ItemContent-"],[class*="RowContent-"],[class*="SelectItemValue-"],[role=menuitem],[role=option],.text-default,.text-secondary,.text-tertiary,.tabular-nums,[cmdk-item],span,p,div,small):not(:where([data-color=danger],[data-color=danger] *,[aria-disabled=true],[aria-disabled=true] *,[data-disabled],[data-disabled] *,[class*="danger"],[class*="warning"],[class*="success"],[class*="error"],[role=alert] *,pre *,code *,.monaco-editor *,.xterm *)){
+ color:#ece6ff!important
+}
+html[data-nyglass=Codex] :is([role=menu],[role=listbox],[data-radix-menu-content],[data-slot="dropdown-menu-content"],[data-slot="popover-content"],.Menu-XroMTp,[class*="MenuList-"],[data-cmdk-root]) :is([class*="Description-"],[class*="secondary"],[class*="tertiary"],[class*="muted"],.text-xs,small):not(:where([data-color=danger] *,[aria-disabled=true] *,[data-disabled] *,[class*="danger"],[class*="warning"],[class*="error"])){
+ color:#d8cef8!important;opacity:1!important
 }
 html[data-nyglass=Codex] :is([role=menu],.Menu-XroMTp,[class*="MenuList-"]):has(.text-default.tabular-nums.whitespace-nowrap) :is(span,div,p,label,button,[role=menuitem]):not(:where([data-color=danger],[data-color=danger] *,[class*="warning"],[class*="danger"],[role=alert] *,[aria-disabled=true] *,[aria-disabled=true],button:disabled)){
  color:#fff!important;-webkit-text-fill-color:#fff!important
