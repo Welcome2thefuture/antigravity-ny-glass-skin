@@ -55,7 +55,10 @@ html[data-nyglass=Antigravity] [data-testid=planner-response-text] :is(td,th){bo
 html[data-nyglass=Antigravity] [data-testid=planner-response-text] :is(th,code:not(pre code)){background:#203756!important;color:#d4edff!important}
 html[data-nyglass=Antigravity] [data-testid=planner-response-text]{--opacity:.81;--round:12px}
 html[data-nyglass=Antigravity] [data-ny-top]{color:#fafdff!important;text-shadow:0 1px 4px #001633}
-html[data-nyglass=Antigravity] button[data-ny-top]{background-color:#0b23477d!important}
+html[data-nyglass=Antigravity] [data-ny-top-wrap]{background:transparent!important;background-image:none!important;box-shadow:none!important;border-color:transparent!important;backdrop-filter:none!important}
+html[data-nyglass=Antigravity] :is(button,[role="button"])[data-ny-top],
+html[data-nyglass=Antigravity] :is(button,[role="button"])[data-ny-top] :is(div,span){background-color:transparent!important;background-image:none!important;box-shadow:none!important}
+html[data-nyglass=Antigravity] :is(button,[role="button"])[data-ny-top]:hover{background-color:rgba(255,255,255,.14)!important}
 html[data-nyglass=Antigravity] [data-ny-fade]{background-image:linear-gradient(0deg,#08182f99,transparent)!important}
 html[data-nyglass=Antigravity] [data-testid=agent-response] :is(time,button:not([role=menu] button),svg:not(pre svg)){color:#dfedff!important;opacity:1!important}
 html[data-nyglass=Antigravity] :is([data-testid=agent-response],.agy-inset-shell) :is([class*="thinking" i],[class*="thought" i],[data-testid*="thinking" i],[data-testid*="thought" i],[data-testid*="status" i],[data-testid*="cancel" i]) :is(span,div,p,button,svg){color:#dfedff!important;opacity:1!important}
